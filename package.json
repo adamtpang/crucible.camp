@@ -14,13 +14,13 @@
     "qr": "node scripts/generate-qr.mjs"
   },
   "dependencies": {
-    "next": "^15.5.28",
+    "next": "^15.5.29",
     "react": "^19",
     "react-dom": "^19",
     "resend": "^6",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "tailwind-merge": "^2.6.0",
+    "tailwind-merge": "^2.6.2",
     "lucide-react": "^0.577.0"
   },
   "devDependencies": {
@@ -32,7 +32,7 @@
     "@tailwindcss/postcss": "^4",
     "postcss": "^8",
     "eslint": "^9",
-    "eslint-config-next": "^15.5.28",
+    "eslint-config-next": "^15.5.29",
     "qrcode": "^1.5.4",
     "@types/qrcode": "^1.5.5"
   }
